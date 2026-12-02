@@ -47,7 +47,7 @@ const Hero = () => {
             words="Transforming Concepts into Seemless User Experiences"
           />
           <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
-            Hi I&apos;m Daksh, a Mern and Next.js Developer based in India.{" "}
+            Hi I&apos;m Daksh, a Mern & Java Spring Boot Developer based in India.{" "}
           </p>
           <div className="flex flex-row justify-center items-center gap-4">
             <a href="#projects">
@@ -59,7 +59,7 @@ const Hero = () => {
             </a>
 
             <a
-              href="/DakskKumarNSUT.pdf"
+              href="/Daksh_Kumar_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -73,7 +73,7 @@ const Hero = () => {
         </div>
 
         <div className="w-full md:w-[45vw]">
-          <ScalesWithImage src="/profile.png" />
+          <ScalesWithImage src="/profile_gpt.png" />
         </div>
       </div>
     </div>

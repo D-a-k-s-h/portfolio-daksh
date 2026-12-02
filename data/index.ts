@@ -72,36 +72,85 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
-    title: "StudyNotion - EdTech Learning Platform",
-    des: "A full-stack EdTech platform where students can purchase courses, watch content, and instructors can manage dashboards and earnings.",
-    img: "/studynotion.png",
-    iconLists: ["/re.svg", "/tail.svg", "/js.svg", "/node.svg", "/mongo.svg", "/redux.svg", "/express.svg"],
-    link: "https://study-notion-kohl-pi.vercel.app/",
+    title: "Fitness Monolith - AI Powered Fitness App",
+    des: "A full stack Java Spring Boot & Next.js application that provides AI recommendations based on user workout routine.",
+    img: "/fitness_monolith.png",
+    iconLists: [
+      "/next.svg",
+      "/tail.svg",
+      "/ts.svg",
+      "/Spring_Boot.svg",
+      "/Postgresql_elephant.svg",
+      "/dock.svg",
+      "/java-icon.svg",
+    ],
+    link: "https://fitness-monolith-ten.vercel.app/",
   },
   {
     id: 2,
-    title: "Chatty - Real Time Chat Application",
-    des: "A real-time chat application with instant messaging, online status, and responsive UI powered by Socket.IO and MERN stack.",
-    img: "/chatty.png",
-    iconLists: ["/re.svg", "/tail.svg", "/js.svg", "/node.svg", "/mongo.svg", "/vite.svg", "/express.svg", "/socket.svg"],
-    link: "https://realtime-chat-app-chatty-li7x.onrender.com",
+    title: "StudyNotion - EdTech Learning Platform",
+    des: "A full-stack EdTech platform where students can purchase courses, watch content, and instructors can manage dashboards and earnings.",
+    img: "/studynotion.png",
+    iconLists: [
+      "/re.svg",
+      "/tail.svg",
+      "/js.svg",
+      "/node.svg",
+      "/mongo.svg",
+      "/redux.svg",
+      "/express.svg",
+    ],
+    link: "https://study-notion-kohl-pi.vercel.app/",
   },
   {
     id: 3,
-    title: "Insurance Gallery - Insurance Web Portal",
-    des: "A responsive insurance platform showcasing policy services, clean UI sections, and smooth navigation for better user experience.",
-    img: "/insurace-gallery.png",
-    iconLists: ["/re.svg", "/tail.svg", "/js.svg", "/node.svg", "/mongo.svg", "/mui.svg", "/express.svg"],
-    link: "https://insurance-gallery.onrender.com/",
+    title: "Chatty - Real Time Chat Application",
+    des: "A real-time chat application with instant messaging, online status, and responsive UI powered by Socket.IO and MERN stack.",
+    img: "/chatty.png",
+    iconLists: [
+      "/re.svg",
+      "/tail.svg",
+      "/js.svg",
+      "/node.svg",
+      "/mongo.svg",
+      "/vite.svg",
+      "/express.svg",
+      "/socket.svg",
+    ],
+    link: "https://realtime-chat-app-chatty-li7x.onrender.com",
   },
   {
     id: 4,
-    title: "BankYou - Online Sewa Kendra Platform",
-    des: "A digital sewa kendra platform designed to simplify banking services, document support, and user accessibility across devices.",
-    img: "/banku-sewa-kendra.png",
-    iconLists: ["/re.svg", "/tail.svg", "/js.svg", "/node.svg", "/mongo.svg", "/mui.svg", "/express.svg"],
-    link: "https://bankyou-sewa-kendra.vercel.app/",
+    title: "Insurance Gallery - Insurance Web Portal",
+    des: "A responsive insurance platform showcasing policy services, clean UI sections, and smooth navigation for better user experience.",
+    img: "/insurace-gallery.png",
+    iconLists: [
+      "/re.svg",
+      "/tail.svg",
+      "/js.svg",
+      "/node.svg",
+      "/mongo.svg",
+      "/mui.svg",
+      "/express.svg",
+    ],
+    link: "https://insurance-gallery.onrender.com/",
   },
+  // {
+  //   id: 5,
+  //   title: "BankYou - Online Sewa Kendra Platform",
+  //   des: "A digital sewa kendra platform designed to simplify banking services, document support, and user accessibility across devices.",
+  //   img: "/banku-sewa-kendra.png",
+  //   iconLists: [
+  //     "/re.svg",
+  //     "/tail.svg",
+  //     "/js.svg",
+  //     "/node.svg",
+  //     "/mongo.svg",
+  //     "/mui.svg",
+  //     "/express.svg",
+  //   ],
+  //   link: "https://bankyou-sewa-kendra.vercel.app/",
+  // },
 ];
 
 export const testimonials = [
@@ -111,7 +160,7 @@ export const testimonials = [
     name: "Divyanshu Aggarwal",
     title: "AI Engineer - Testing",
     img: "/divyanshu.png",
-    badge: "/badge1.png"
+    badge: "/badge1.png",
   },
   {
     quote:
@@ -119,7 +168,7 @@ export const testimonials = [
     name: "Divyanshu Aggarwal",
     title: "AI Engineer - Testing",
     img: "/divyanshu.png",
-    badge: "/badge1.png"
+    badge: "/badge1.png",
   },
   // {
   //   quote:
@@ -179,36 +228,36 @@ export const workExperience = [
     className: "md:col-span-2", // change to md:col-span-2
     thumbnail: "/exp2.svg",
   },
-//   {
-//     id: 3,
-//     title: "Freelance App Dev Project",
-//     desc: "Led the dev of a mobile app for a client, from initial concept to deployment on app stores.",
-//     className: "md:col-span-2", // change to md:col-span-2
-//     thumbnail: "/exp3.svg",
-//   },
-//   {
-//     id: 4,
-//     title: "Lead Frontend Developer",
-//     desc: "Developed and maintained user-facing features using modern frontend technologies.",
-//     className: "md:col-span-2",
-//     thumbnail: "/exp4.svg",
-//   },
+  //   {
+  //     id: 3,
+  //     title: "Freelance App Dev Project",
+  //     desc: "Led the dev of a mobile app for a client, from initial concept to deployment on app stores.",
+  //     className: "md:col-span-2", // change to md:col-span-2
+  //     thumbnail: "/exp3.svg",
+  //   },
+  //   {
+  //     id: 4,
+  //     title: "Lead Frontend Developer",
+  //     desc: "Developed and maintained user-facing features using modern frontend technologies.",
+  //     className: "md:col-span-2",
+  //     thumbnail: "/exp4.svg",
+  //   },
 ];
 
 export const socialMedia = [
   {
     id: 1,
     img: "/git.svg",
-    link: "https://github.com/D-a-k-s-h"
+    link: "https://github.com/D-a-k-s-h",
   },
   {
     id: 2,
     img: "/instagram.svg",
-    link: "https://www.instagram.com/preet_daksh_1313/"
+    link: "https://www.instagram.com/preet_daksh_1313/",
   },
   {
     id: 3,
     img: "/link.svg",
-    link: "https://www.linkedin.com/in/daksh-k-789083257"
+    link: "https://www.linkedin.com/in/daksh-k-789083257",
   },
 ];

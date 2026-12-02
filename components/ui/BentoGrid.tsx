@@ -54,8 +54,8 @@ export const BentoGridItem = ({
   titleClassName?: string;
   spareImg?: string;
 }) => {
-  const leftLists = ["ReactJS", "ExpressJS", "NodeJS"];
-  const rightLists = ["NextJS", "Socket.io", "MongoDB"];
+  const leftLists = ["NextJS", "Java", "Spring Boot",];
+  const rightLists = ["MERN", "PostgreSQL", "Docker"];
 
   const [copied, setCopied] = useState(false);
 
